@@ -41,6 +41,13 @@ $result = mysqli_query($conn, $sql);
             <td><?php echo $row['phone']; ?></td>
             <td><?php echo $row['username']; ?></td>
             <td><?php echo $row['created_at']; ?></td>
+            <td>
+              <?php if (!empty($row['filename'])): ?>
+                <img src="/uploads/<?php echo $row['filename']; ?>" alt="User Image" width="80" height="80">
+              <?php else: ?>
+                <span class="text-muted">No Image</span>
+              <?php endif; ?>
+            </td>
           </tr>
         <?php endwhile; ?>
       </tbody>

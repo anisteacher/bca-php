@@ -9,7 +9,7 @@
 <body>
 <div class="container mt-5">
   <h2 class="mb-4">User Registration</h2>
-  <form action="insert.php" method="POST">
+  <form action="insert.php" method="POST" enctype="multipart/form-data">
     
     <div class="mb-3">
       <label for="name" class="form-label">Full Name</label>
@@ -35,6 +35,10 @@
       <label for="password" class="form-label">Password</label>
       <input type="password" class="form-control" id="password" name="password" required>
     </div>
+
+    <div class="mb-3">
+     <label>Select file to upload:</label><br><br>
+      <input type="file" name="fileToUpload" id="fileToUpload"><br><br></div>
 
     <button type="submit" class="btn btn-primary">Submit</button>
   </form>
