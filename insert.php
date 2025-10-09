@@ -11,7 +11,7 @@ $target_dir = "uploads/";
 $target_file = $target_dir . basename($_FILES["fileToUpload"]["name"]);
 $filename = basename($_FILES["fileToUpload"]["name"]);
 $uploadOk = 1;
-$fileType = strtolower(pathinfo($target_file, PATHINFO_EXTENSION));
+$fileType = strtolower(pathinfo($target_file, PATHINFO_EXTENSION)); //jpeg
 
 if (file_exists($target_file)) {
     echo "Sorry, file already exists.";
